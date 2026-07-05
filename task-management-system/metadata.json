@@ -1,0 +1,6 @@
+{
+  "name": "Task Management System",
+  "description": "A professional full-stack task management application with a clean Notion-like UI, real-time-like updates, calendar views, analytics dashboards, and AI-powered task suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
